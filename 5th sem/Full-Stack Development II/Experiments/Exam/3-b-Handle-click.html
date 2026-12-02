@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Click Event</title>
+</head>
+
+<body>
+
+    <h2>Button Click Event</h2>
+
+    <button id="btn">Click Me</button>
+
+    <p id="result"></p>
+
+    <script>
+        document.getElementById("btn").addEventListener("click", function () {
+
+            document.getElementById("result").innerHTML =
+                "Button clicked successfully!";
+
+        });
+
+    </script>
+
+</body>
+
+</html>
